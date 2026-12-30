@@ -62,7 +62,7 @@ const isSignUpLive = Boolean(SIGN_UP_URL.trim());
 <Layout title="WE ARE THE TIGERS - AUDITION PACK">
   <Fragment slot="head">
     <meta name="robots" content="noindex, nofollow" />
-    <link href="https://fonts.googleapis.com/css2?family=Graduate&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Bevan:ital@0;1&display=swap" rel="stylesheet" />
   </Fragment>
 
   <!-- Cover / Hero Section (White so temp logo blends cleanly) -->
@@ -88,7 +88,7 @@ const isSignUpLive = Boolean(SIGN_UP_URL.trim());
         We Are The Tigers premiered at the Hudson Backstage Theatre in Los Angeles, CA on October 2, 2015. It then had its off-Broadway debut at Theatre 80 St. Marks on February 21, 2019.
       </p>
 
-      <p class="font-varsity text-4xl sm:text-6xl lg:text-7xl uppercase tracking-[0.06em] text-black mb-8 [text-shadow:4px_4px_0_#ef7b26]">
+      <p class="font-varsity text-4xl sm:text-6xl lg:text-7xl uppercase tracking-[0.03em] text-black mb-8 [text-shadow:2px_2px_0_#ef7b26] sm:[text-shadow:3px_3px_0_#ef7b26] lg:[text-shadow:4px_4px_0_#ef7b26]">
         AUDITION PACK
       </p>
 
@@ -155,28 +155,28 @@ const isSignUpLive = Boolean(SIGN_UP_URL.trim());
   </nav>
 
   <!-- SHOW INFO (Full Orange) -->
-  <section id="show-info" class="scroll-mt-36 bg-[#ef7b26] tiger-stripes-orange text-black py-16 sm:py-24 border-b-4 border-black">
+  <section id="show-info" class="scroll-mt-36 bg-[#b34a04] tiger-stripes-orange text-white py-16 sm:py-24 border-b-4 border-black">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-varsity text-3xl sm:text-5xl uppercase tracking-[0.06em] text-black mb-8 pb-3 border-b-4 border-black inline-block">
+      <h2 class="font-varsity text-3xl sm:text-5xl uppercase tracking-[0.03em] text-white mb-8 pb-3 border-b-4 border-white inline-block">
         SHOW INFO
       </h2>
 
-      <div class="space-y-6 text-lg sm:text-xl leading-relaxed font-medium text-black">
+      <div class="space-y-6 text-lg sm:text-xl leading-relaxed font-medium text-white">
         <p>
           The Tigers’ high school cheerleading squad is meeting for their annual sleepover at captain Riley’s house – and they’ve brought plenty of their teenage troubles with them. Love triangles, a lustful boyfriend and hurt feelings over a now-viral cheer stunt gone wrong complicate their team-bonding activities. But so does the untimely death of one of their own in the front yard. Will that be the only murder? And who did it? With a pop-driven, belty score and a seriously silly book, We Are the Tigers will have audiences cheering for the Tigers as the Tigers learn to cheer for themselves.<sup class="ml-0.5 font-extrabold"><a href="#source-1" class="hover:underline">1</a></sup>
         </p>
 
-        <p class="font-bold border-l-4 border-black pl-5 py-1">
+        <p class="font-bold border-l-4 border-white pl-5 py-1">
           We Are The Tigers has never been produced in germany so this is a premiere for all of us. (this needs to be rewritten)
         </p>
 
-        <p id="source-1" class="text-xs sm:text-sm font-normal text-black/85 pt-4 border-t-2 border-black/25">
+        <p id="source-1" class="text-xs sm:text-sm font-normal text-white/90 pt-4 border-t-2 border-white/30">
           <sup>1</sup> from{' '}
           <a
             href="https://www.concordtheatricals.com/p/99420/we-are-the-tigers"
             target="_blank"
             rel="noopener noreferrer"
-            class="underline font-semibold hover:text-white transition-colors break-all"
+            class="underline font-semibold hover:text-black transition-colors break-all"
           >
             https://www.concordtheatricals.com/p/99420/we-are-the-tigers
           </a>
@@ -188,21 +188,21 @@ const isSignUpLive = Boolean(SIGN_UP_URL.trim());
   <!-- TEAM INFO (Full White) -->
   <section id="team-info" class="scroll-mt-36 bg-white tiger-stripes-white text-black py-16 sm:py-24 border-b-4 border-black">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-varsity text-3xl sm:text-5xl uppercase tracking-[0.06em] text-black mb-8 pb-3 border-b-4 border-[#ef7b26] inline-block">
+      <h2 class="font-varsity text-3xl sm:text-5xl uppercase tracking-[0.03em] text-black mb-8 pb-3 border-b-4 border-[#ef7b26] inline-block">
         TEAM INFO
       </h2>
 
-      <p class="text-lg sm:text-xl leading-relaxed text-neutral-900 mb-12">
+      <p class="text-lg sm:text-xl leading-relaxed text-neutral-900 mb-8 sm:mb-12">
         <strong class="text-black">kind of musical</strong> is a non-professional, English speaking musical theater group based in Berlin. The team consists of seasoned performers and creatives as well as beginners who are excited to take their first steps in a musical theater production. After our first two productions of <em>The Guy Who Didn’t Like Musicals</em> in 2025, and <em>Urinetown</em> in 2026, we are back and more excited than ever to be making fun, thought-provoking, ambitious musical theatre.
       </p>
 
-      <dl class="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-6">
+      <dl class="grid grid-cols-1 sm:grid-cols-2 gap-x-10 gap-y-3 sm:gap-y-6">
         {team.map((member) => (
-          <div class="border-b-2 border-black pb-4">
-            <dt class="font-varsity text-xs sm:text-sm tracking-widest text-[#c4590d] mb-1">
+          <div class="border-b-2 border-black pb-2.5 sm:pb-4">
+            <dt class="font-varsity text-[11px] sm:text-sm tracking-wider sm:tracking-widest text-[#c4590d] mb-0.5 sm:mb-1">
               {member.role}:
             </dt>
-            <dd class="text-xl sm:text-2xl font-extrabold text-black">
+            <dd class="text-base sm:text-2xl font-extrabold text-black">
               {member.name}
             </dd>
           </div>
@@ -212,42 +212,42 @@ const isSignUpLive = Boolean(SIGN_UP_URL.trim());
   </section>
 
   <!-- SCHEDULE (Full Orange) -->
-  <section id="schedule" class="scroll-mt-36 bg-[#ef7b26] tiger-stripes-orange text-black py-16 sm:py-24 border-b-4 border-black">
+  <section id="schedule" class="scroll-mt-36 bg-[#b34a04] tiger-stripes-orange text-white py-16 sm:py-24 border-b-4 border-black">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-varsity text-3xl sm:text-5xl uppercase tracking-[0.06em] text-black mb-10 pb-3 border-b-4 border-black inline-block">
+      <h2 class="font-varsity text-3xl sm:text-5xl uppercase tracking-[0.03em] text-white mb-10 pb-3 border-b-4 border-white inline-block">
         SCHEDULE
       </h2>
 
       <!-- Auditions Dates (highlighted date pills) -->
       <div class="mb-12">
-        <h3 class="font-varsity text-xl sm:text-2xl uppercase tracking-wider text-black mb-6">
+        <h3 class="font-varsity text-xl sm:text-2xl uppercase tracking-wider text-white mb-6">
           Auditions:
         </h3>
 
-        <ul class="space-y-4">
+        <ul class="space-y-3">
           {auditionTimeline.map((item) => (
-            <li class="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 border-b-2 border-black/20 pb-4 last:border-b-0">
-              <span class="inline-flex w-fit shrink-0 items-center rounded-md border-2 border-black bg-white px-3.5 py-1.5 text-sm sm:text-base font-extrabold text-black shadow-[3px_3px_0_#000]">
+            <li class="flex flex-col sm:flex-row sm:items-center gap-0.5 sm:gap-4 rounded-lg border-2 border-black bg-white px-4 py-3 shadow-[3px_3px_0_#000]">
+              <span class="shrink-0 text-sm sm:text-base font-extrabold text-[#c4590d] sm:min-w-[195px]">
                 {item.date}:
               </span>
-              <span class="text-lg sm:text-xl font-bold text-black">{item.text}</span>
+              <span class="text-base sm:text-lg font-bold text-black">{item.text}</span>
             </li>
           ))}
         </ul>
       </div>
 
       <!-- Rehearsal schedule -->
-      <div class="mb-10 pt-8 border-t-4 border-black">
-        <h3 class="font-varsity text-xl sm:text-2xl uppercase tracking-wider text-black mb-4">
+      <div class="mb-10 pt-8 border-t-4 border-white/40">
+        <h3 class="font-varsity text-xl sm:text-2xl uppercase tracking-wider text-white mb-4">
           Rehearsal schedule:
         </h3>
         <div class="inline-block rounded-md border-2 border-black bg-white px-4 py-2 text-lg sm:text-xl font-extrabold text-black shadow-[3px_3px_0_#000] mb-4">
           Saturdays, 5-10pm &amp; Wednesdays, 7-10pm
         </div>
-        <p class="text-base sm:text-lg italic font-medium text-black mb-3">
+        <p class="text-base sm:text-lg italic font-medium text-white mb-3">
           We’ll communicate at least 1 month in advance which dates you’ll be required to attend.
         </p>
-        <p class="text-base sm:text-lg font-bold text-black">
+        <p class="text-base sm:text-lg font-bold text-white">
           Intensive rehearsals from mid-July, including extra rehearsals on Sundays (details, dates &amp; times TBA)
         </p>
       </div>
@@ -268,7 +268,7 @@ const isSignUpLive = Boolean(SIGN_UP_URL.trim());
   <!-- FUNDING (Full White) -->
   <section id="funding" class="scroll-mt-36 bg-white tiger-stripes-white text-black py-16 sm:py-24 border-b-4 border-black">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-varsity text-3xl sm:text-5xl uppercase tracking-[0.06em] text-black mb-8 pb-3 border-b-4 border-[#ef7b26] inline-block">
+      <h2 class="font-varsity text-3xl sm:text-5xl uppercase tracking-[0.03em] text-black mb-8 pb-3 border-b-4 border-[#ef7b26] inline-block">
         FUNDING
       </h2>
 
@@ -284,13 +284,13 @@ const isSignUpLive = Boolean(SIGN_UP_URL.trim());
   </section>
 
   <!-- DIVERSITY (Full Orange) -->
-  <section id="diversity" class="scroll-mt-36 bg-[#ef7b26] tiger-stripes-orange text-black py-16 sm:py-24 border-b-4 border-black">
+  <section id="diversity" class="scroll-mt-36 bg-[#b34a04] tiger-stripes-orange text-white py-16 sm:py-24 border-b-4 border-black">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="font-varsity text-3xl sm:text-5xl uppercase tracking-[0.06em] text-black mb-8 pb-3 border-b-4 border-black inline-block">
+      <h2 class="font-varsity text-3xl sm:text-5xl uppercase tracking-[0.03em] text-white mb-8 pb-3 border-b-4 border-white inline-block">
         DIVERSITY
       </h2>
 
-      <div class="space-y-6 text-lg sm:text-xl leading-relaxed font-medium text-black">
+      <div class="space-y-6 text-lg sm:text-xl leading-relaxed font-medium text-white">
         <p>
           Though all of the show’s characters are teenagers we encourage <strong class="font-extrabold">people of all ages</strong> to audition. A youthful energy is more important than “looking young”.
         </p>
@@ -311,11 +311,11 @@ const isSignUpLive = Boolean(SIGN_UP_URL.trim());
   <section id="auditions" class="scroll-mt-36 bg-white tiger-stripes-white text-black py-16 sm:py-24 border-b-4 border-black">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
       <div>
-        <h2 class="font-varsity text-3xl sm:text-5xl uppercase tracking-[0.06em] text-black mb-8 pb-3 border-b-4 border-[#ef7b26] inline-block">
+        <h2 class="font-varsity text-3xl sm:text-5xl uppercase tracking-[0.03em] text-black mb-8 pb-3 border-b-4 border-[#ef7b26] inline-block">
           AUDITIONS
         </h2>
         <p class="text-lg sm:text-xl leading-relaxed text-neutral-900">
-          The deadline to sign up for auditions is <span class="inline-block rounded-md border-2 border-black bg-[#ef7b26] px-2.5 py-0.5 text-sm sm:text-base font-extrabold text-black shadow-[3px_3px_0_#000] align-baseline">February 3rd</span>. We will inform you of your time slot on <span class="inline-block rounded-md border-2 border-black bg-[#ef7b26] px-2.5 py-0.5 text-sm sm:text-base font-extrabold text-black shadow-[3px_3px_0_#000] align-baseline">February 4th (EOD)</span>, according to your stated availability.
+          The deadline to sign up for auditions is <strong class="text-black underline decoration-[#ef7b26] decoration-4 underline-offset-4">February 3rd</strong>. We will inform you of your time slot on <strong class="text-black underline decoration-[#ef7b26] decoration-4 underline-offset-4">February 4th (EOD)</strong>, according to your stated availability.
         </p>
       </div>
 
@@ -375,14 +375,14 @@ const isSignUpLive = Boolean(SIGN_UP_URL.trim());
   </section>
 
   <!-- CHARACTERS & MATERIALS (Full Orange) -->
-  <section class="bg-[#ef7b26] tiger-stripes-orange text-black py-16 sm:py-24 border-b-4 border-black">
+  <section class="bg-[#b34a04] tiger-stripes-orange text-white py-16 sm:py-24 border-b-4 border-black">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
       <!-- CHARACTERS -->
       <div id="characters" class="scroll-mt-36">
-        <h2 class="font-varsity text-3xl sm:text-5xl uppercase tracking-[0.06em] text-black mb-8 pb-3 border-b-4 border-black inline-block">
+        <h2 class="font-varsity text-3xl sm:text-5xl uppercase tracking-[0.03em] text-white mb-8 pb-3 border-b-4 border-white inline-block">
           CHARACTERS
         </h2>
-        <div class="space-y-5 text-lg sm:text-xl leading-relaxed font-medium text-black">
+        <div class="space-y-5 text-lg sm:text-xl leading-relaxed font-medium text-white">
           <p>
             We Are The Tigers is a show with a main ensemble cast including 10 roles. Out of these 10 roles 3 are a bit smaller. Every role does have a solo.
           </p>
@@ -392,21 +392,21 @@ const isSignUpLive = Boolean(SIGN_UP_URL.trim());
           <p>
             While this is not a dance-heavy show we are looking for strong, confident movers with lots of energy, being able to remember staging patterns and positions and also the ability to show teenage angst through movement. Good rhythm is important too.
           </p>
-          <p class="font-bold border-l-4 border-black pl-5 py-1">
+          <p class="font-bold border-l-4 border-white pl-5 py-1">
             Please note that due to licensing requirements, we can only offer gender-blind casting in rare cases, and only when the character's gender and song key remain <strong class="underline decoration-2 underline-offset-4">unchanged</strong>.
           </p>
         </div>
       </div>
 
       <!-- MATERIALS -->
-      <div id="materials" class="scroll-mt-36 pt-12 border-t-4 border-black">
-        <h2 class="font-varsity text-3xl sm:text-5xl uppercase tracking-[0.06em] text-black mb-8 pb-3 border-b-4 border-black inline-block">
+      <div id="materials" class="scroll-mt-36 pt-12 border-t-4 border-white/40">
+        <h2 class="font-varsity text-3xl sm:text-5xl uppercase tracking-[0.03em] text-white mb-8 pb-3 border-b-4 border-white inline-block">
           MATERIALS
         </h2>
 
-        <div class="space-y-8 text-lg sm:text-xl leading-relaxed font-medium text-black">
+        <div class="space-y-8 text-lg sm:text-xl leading-relaxed font-medium text-white">
           <div>
-            <h3 class="font-varsity text-xl sm:text-2xl uppercase tracking-wider text-black mb-3">
+            <h3 class="font-varsity text-xl sm:text-2xl uppercase tracking-wider text-white mb-3">
               ACTING &amp; SINGING:
             </h3>
             <p>
@@ -415,7 +415,7 @@ const isSignUpLive = Boolean(SIGN_UP_URL.trim());
           </div>
 
           <div>
-            <h3 class="font-varsity text-xl sm:text-2xl uppercase tracking-wider text-black mb-3">
+            <h3 class="font-varsity text-xl sm:text-2xl uppercase tracking-wider text-white mb-3">
               DANCE:
             </h3>
             <p>
@@ -494,7 +494,7 @@ const isSignUpLive = Boolean(SIGN_UP_URL.trim());
   <section id="sign-up" class="scroll-mt-36 bg-black tiger-stripes-black text-white pt-20 pb-8 -mb-16 border-t-4 border-[#ef7b26]">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-16">
-        <h2 class="font-varsity text-3xl sm:text-5xl lg:text-6xl uppercase tracking-[0.06em] text-white mb-8 [text-shadow:4px_4px_0_#ef7b26]">
+        <h2 class="font-varsity text-3xl sm:text-5xl lg:text-6xl uppercase tracking-[0.03em] text-white mb-8 [text-shadow:2px_2px_0_#ef7b26] sm:[text-shadow:3px_3px_0_#ef7b26] lg:[text-shadow:4px_4px_0_#ef7b26]">
           SIGN UP FOR AUDITIONS!
         </h2>
 
@@ -589,7 +589,7 @@ const isSignUpLive = Boolean(SIGN_UP_URL.trim());
 
 <style>
   .font-varsity {
-    font-family: 'Graduate', 'Montserrat', serif;
+    font-family: 'Bevan', 'Montserrat', serif;
   }
 
   /* Authentic Bengal tiger-stripe vector texture (zero tile seams) */
